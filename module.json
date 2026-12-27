@@ -6,7 +6,7 @@
     },
     "author": "PsykoDev",
     "description": "Free Flight on Exodor",
-    "servers": ["https://raw.githubusercontent.com/PsykoDev/FF/master/"],
-    "supportUrl": "https://github.com/PsykoDev/FF/issues",
+    "servers": ["https://raw.githubusercontent.com/CatAnnaDev/FF/master/"],
+    "supportUrl": "https://github.com/CatAnnaDev/FF/issues",
     "version": "87.05"
 }
